@@ -1,40 +1,39 @@
 # Daniel Gómez Manera
-**Estudiante de Ingeniería del Software - Universidad Complutense de Madrid | Especialización en Ciberseguridad e IA**
+**Software Engineering Student - Universidad Complutense de Madrid**
 
-Bienvenido a mi repositorio principal. Como estudiante de tercer año de Ingeniería del Software, utilizo este espacio para alojar mi código académico y documentar mi avance práctico en las áreas de seguridad (ofensiva y defensiva) y automatización de sistemas. 
+Welcome to my main repository. As a third-year Software Engineering student, I use this space to host my academic code and document my practical progress in software development and systems automation. 
 
-Mi enfoque profesional se basa en una premisa clara: dominar el desarrollo y la arquitectura del software es el paso fundamental para poder auditar y proteger infraestructuras tecnológicas con rigor.
-
----
-
-### Stack Tecnológico y Habilidades
-
-*   **Lenguajes de Programación:** Python, Java, C++, Bash, SQL.
-*   **Sistemas y Redes:** Entornos Linux, análisis de tráfico (Wireshark), administración de sistemas.
-*   **Control de Versiones y Metodologías:** Git, GitHub, arquitecturas de software seguro.
+My professional focus is based on a clear premise: mastering software development and system architecture is the fundamental step to building robust, efficient, and high-quality technological solutions.
 
 ---
 
-### Desarrollo Profesional (Verano 2026)
+### Tech Stack & Skills
 
-*   **Google Cybersecurity Professional Certificate (En curso):** Desarrollando capacidades analíticas para la respuesta ante incidentes. Uso de herramientas SIEM (Splunk, Chronicle), sistemas de detección de intrusos (Suricata) y aplicación de frameworks de la industria.
-*   **Automatización (Scripting):** Creación de herramientas orientadas a la administración de sistemas operativos y resolución de tareas de red mediante Python y Bash.
-*   **Documentación Técnica:** Elaboración de informes (*writeups*) detallando la resolución de laboratorios prácticos de ciberseguridad y análisis de red.
-
----
-
-### Proyectos Destacados
-
-*   **Controlador de animales por regiones y componente visual** 
-    *Descripción:* Aplicación de gestión desarrollada en Java aplicando Programación Orientada a Objetos, persistencia de datos, arquitectura MVC e interfaz gráfica de usuario (GUI).
-    *Código:* El enlace al repositorio del proyecto estará disponible en breve.
-
-*   **Documentación y Laboratorios de Seguridad** *(En desarrollo)*
-    *Descripción:* Repositorio donde alojo mis scripts de automatización y los análisis de logs realizados durante la certificación de Google.
+*   **Programming Languages:** Solid knowledge of Python, Java, and C++, alongside SQL and Bash.
+*   **Academic Foundation (UCM - 3rd Year):** Based on the 2019 Software Engineering syllabus, I have developed strong skills in **Data Structures and Algorithms**, **Object-Oriented Programming (OOP)**, **Relational Databases**, **Operating Systems**, and the complete **Software Engineering Lifecycle** (requirements, design, and modeling).
+*   **Version Control & Methodologies:** Git, GitHub, Software Architecture (MVC), Agile principles.
 
 ---
 
-### Contacto y Enlaces de Interés
+### Professional Development
 
-*   **LinkedIn:** www.linkedin.com/in/daniel-gómez-manera-a1998b418
+*   **Python Course (Udemy - In progress):** Currently taking an in-depth Python course to expand my programming toolkit. I am acquiring practical skills in advanced scripting, automation, object-oriented programming in Python, and data handling.
+*   **Software Architecture:** Deepening my understanding of system design and efficient problem-solving through academic and personal software projects.
+
+---
+
+### Featured Projects
+
+*   **Animal Controller by Regions and Visual Component** 
+    *   *Description:* Management application developed in Java applying Object-Oriented Programming, data persistence, MVC architecture, and a Graphical User Interface (GUI).
+    *   *Code:* The link to the project repository will be available soon.
+
+*   **Python Automation & Practice Scripts** *(In development)*
+    *   *Description:* A repository where I host my scripts, mini-projects, and exercises developed during my current Python studies on Udemy.
+
+---
+
+### Contact & Links
+
+*   **LinkedIn:** [Daniel Gómez Manera](https://www.linkedin.com/in/daniel-gómez-manera-a1998b418)
 *   **Email:** danigomezzm@gmail.com
